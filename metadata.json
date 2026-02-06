@@ -1,0 +1,5 @@
+{
+  "name": "Tebak Kata",
+  "description": "Aplikasi permainan edukatif untuk siswa sekolah dasar (SD) untuk belajar kosakata Ilmu Pengetahuan Alam (IPA) dengan cara melengkapi huruf yang hilang. Aplikasi ini memiliki tiga tingkat kesulitan yang dapat disesuaikan.",
+  "requestFramePermissions": []
+}
